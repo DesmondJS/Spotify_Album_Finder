@@ -9,7 +9,6 @@ A React application that allows users to search for an artist and view all their
 - Fetch albums using Spotify API
 - Displays album cover, name, release date
 - Direct link to album on Spotify
-- Responsive grid layout
 
 ---
 
@@ -19,7 +18,6 @@ A React application that allows users to search for an artist and view all their
 - React Bootstrap
 - Spotify Web API
 - Fetch API
-- CSS Grid (responsive layout)
 
 ---
 

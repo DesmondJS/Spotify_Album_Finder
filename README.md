@@ -1,15 +1,20 @@
 # 🎵 Spotify Album Finder App
 ## React + Vite
 
-A React application that allows users to search for an artist and view all their albums using the Spotify Web API.
+A responsive React web application that integrates with the Spotify Web API to allow users to search for an artist and dynamically view their albums.
 
-## 🚀 Features
+This project demonstrates third-party API integration, OAuth token handling using the Client Credentials flow, pagination management, and proper API rate-limit handling.
 
-- Search any artist
-- Fetch albums using Spotify API
-- Displays album cover, name, release date
-- Direct link to album on Spotify
+Built as a portfolio project to practice real-world API consumption and frontend state management.
 
+## 🚀 Project Overview
+
+- Search for any artist available on Spotify
+- Retrieve album data in real time from Spotify's REST API
+- Display album artwork, name, release date, and direct Spotify link
+- Handle paginated API responses safely
+- Manage rate-limiting errors
+  
 ---
 
 ## 🛠 Tech Stack
@@ -18,6 +23,16 @@ A React application that allows users to search for an artist and view all their
 - React Bootstrap
 - Spotify Web API
 - Fetch API
+
+---
+
+## 🧠 Technical Highlights
+
+- Implemented Spotify OAuth Client Credentials flow
+- Managed API keys securely using environment variables
+- Prevented infinite API request loops during pagination
+- Added response validation to handle rate-limit errors
+- Built responsive UI using React-Bootstrap and Flexbox layout
 
 ---
 

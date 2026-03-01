@@ -46,7 +46,7 @@ Create a new app and obtain:
 In the root directory:
 Add:
 
-VITE_CLIENT_ID=your_spotify_client_id
+VITE_CLIENT_ID=your_spotify_client_id  
 VITE_CLIENT_SECRET=your_spotify_client_secret
 
 ---
@@ -64,8 +64,6 @@ npm run dev
 
 ## ⚠ Important Notes
 
-Do NOT expose your Client Secret publicly.
-
-.env is included in .gitignore.
-
-If you encounter 429 Too Many Requests, wait before retrying.
+- Do NOT expose your Client Secret publicly.
+- .env is included in .gitignore.
+- If you encounter 429 Too Many Requests, wait before retrying.
